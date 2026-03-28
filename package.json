@@ -16,9 +16,10 @@
     "jspdf": "latest"
   },
   "devDependencies": {
-    "@capacitor/cli": "latest",
     "@capacitor/android": "latest",
+    "@capacitor/cli": "latest",
     "@capacitor/ios": "latest",
+    "typescript": "^6.0.2",
     "vite": "latest"
   }
 }
