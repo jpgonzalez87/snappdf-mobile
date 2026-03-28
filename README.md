@@ -1,5 +1,8 @@
 # SnapPDF
 
+<img width="891" height="568" alt="image" src="https://github.com/user-attachments/assets/63377767-3a24-4f2d-88a6-6697b21e7f90" />
+
+
 Convertí múltiples imágenes en un único PDF de forma simple, rápida y local.
 
 SnapPDF es una app web-first pensada para transformar fotos o imágenes PNG/JPG en un solo archivo PDF, con una experiencia liviana, directa y preparada para evolucionar a Android e iOS.
