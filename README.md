@@ -1,54 +1,54 @@
-# SnapPDF mobile starter
+# SnapPDF
 
-Base inicial para convertir tu herramienta de unir imágenes a PDF en una app web-first lista para empaquetar con Capacitor para Android e iOS.
+Convertí múltiples imágenes en un único PDF de forma simple, rápida y local.
+
+SnapPDF es una app web-first pensada para transformar fotos o imágenes PNG/JPG en un solo archivo PDF, con una experiencia liviana, directa y preparada para evolucionar a Android e iOS.
+
+## ¿Qué hace?
+
+Hoy SnapPDF permite:
+
+- seleccionar múltiples imágenes
+- ordenarlas antes de exportar
+- generar un único PDF
+- procesar todo localmente en el dispositivo del usuario
+
+Esto significa una experiencia más privada y rápida, sin depender de subir archivos a un servidor.
+
+## ¿Por qué SnapPDF?
+
+La idea detrás de SnapPDF es resolver una necesidad muy común con una experiencia simple:
+
+- unir fotos de documentos en un solo PDF
+- convertir imágenes en un archivo fácil de compartir
+- ofrecer una base moderna para una futura app mobile
+- priorizar velocidad, simplicidad y privacidad
+
+## Estado actual del proyecto
+
+Este repositorio contiene el starter inicial de SnapPDF:
+
+- app web construida con Vite
+- generación de PDF con jsPDF
+- base lista para empaquetar con Capacitor
+- estructura preparada para Android, iOS y Web
 
 ## Stack
+
 - Vite
 - JavaScript
 - jsPDF
 - Capacitor
 
 ## Requisitos previos
-- Node.js instalado
-- Para Android: Android Studio
-- Para iOS: macOS + Xcode
 
-## Instalar dependencias
+- Node.js instalado
+- Android Studio para compilar Android
+- macOS + Xcode para compilar iOS
+
+## Cómo correr el proyecto
+
+### Instalar dependencias
+
 ```bash
 npm install
-```
-
-## Levantar en navegador
-```bash
-npm run dev
-```
-
-## Generar build web
-```bash
-npm run build
-```
-
-## Crear proyectos nativos
-```bash
-npx cap add android
-npx cap add ios
-```
-
-## Sincronizar el build web dentro de Android/iOS
-```bash
-npm run build
-npx cap sync
-```
-
-## Abrir proyectos nativos
-```bash
-npm run cap:android
-npm run cap:ios
-```
-
-## Próximos pasos recomendados
-1. Cambiar reordenamiento por drag & drop
-2. Agregar rotación de imágenes
-3. Agregar compresión
-4. Preparar pantalla de onboarding corta
-5. Definir plan Free vs Pro
